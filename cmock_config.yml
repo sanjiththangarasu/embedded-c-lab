@@ -1,0 +1,9 @@
+:cmock:
+  :mock_path: 'tests/mocks'
+  :mock_prefix: 'Mock'
+  :mock_suffix: ''
+  :plugins:
+    - :return_thru_ptr
+  :verbosity: 2
+  :when_no_prototypes: :error
+  :fail_on_unexpected_calls: true

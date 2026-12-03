@@ -30,3 +30,7 @@ core.*
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# CMock generated files
+/tests/mocks/Mocksensor.c
+/tests/mocks/Mocksensor.h
