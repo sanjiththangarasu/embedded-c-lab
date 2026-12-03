@@ -1,0 +1,30 @@
+# Compiled executables and object files
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+
+# Debug and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Core dumps
+core
+core.*
+
+# VS Code temporary files
+.vscode/*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

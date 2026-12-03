@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Embedded C Project",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-std=c11",
+                "-Wall",
+                "-Wextra",
+                "-Werror",
+                "-g",
+                "-I${workspaceFolder}/include",
+                "${workspaceFolder}/src/main.c",
+                "${workspaceFolder}/src/message.c",
+                "-o",
+                "${workspaceFolder}/build/hello_embedded"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Compile the modular Embedded C project using GCC."
+        }
+    ]
+}
