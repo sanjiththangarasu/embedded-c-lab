@@ -1,5 +1,5 @@
-#include <stdio.h>
 #include "message.h"
+#include <stdio.h>
 
 void display_message(void)
 {

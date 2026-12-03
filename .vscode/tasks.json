@@ -1,4 +1,3 @@
-
 {
     "version": "2.0.0",
     "tasks": [
@@ -26,6 +25,20 @@
                 "$gcc"
             ],
             "detail": "Compile the complete modular Embedded C project using GCC."
+        },
+        {
+            "label": "Run Cppcheck Static Analysis",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--build",
+                "${workspaceFolder}/cmake-build-vscode",
+                "--target",
+                "static-analysis"
+            ],
+            "group": "test",
+            "problemMatcher": [],
+            "detail": "Run Cppcheck static analysis through CMake."
         }
     ]
 }

@@ -1,4 +1,3 @@
-
 # Minimum required CMake version
 cmake_minimum_required(VERSION 3.16)
 
@@ -34,5 +33,24 @@ if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
             -Wextra
             -Werror
             -Wpedantic
+    )
+endif()
+
+# Find Cppcheck static analysis tool
+find_program(CPPCHECK_EXECUTABLE cppcheck)
+
+# Add static analysis target if Cppcheck is installed
+if(CPPCHECK_EXECUTABLE)
+    add_custom_target(static-analysis
+        COMMAND ${CPPCHECK_EXECUTABLE}
+            --enable=warning,style,performance,portability
+            --std=c11
+            --language=c
+            --error-exitcode=1
+            -I ${PROJECT_SOURCE_DIR}/include
+            ${PROJECT_SOURCE_DIR}/src
+        WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
+        COMMENT "Running Cppcheck static analysis"
+        VERBATIM
     )
 endif()

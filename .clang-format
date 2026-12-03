@@ -1,0 +1,34 @@
+
+# Embedded C project formatting configuration
+
+# Base coding style
+BasedOnStyle: LLVM
+
+# Indentation
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# Braces and control statements
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# Line formatting
+ColumnLimit: 100
+MaxEmptyLinesToKeep: 1
+
+# Spaces
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceAfterCStyleCast: false
+PointerAlignment: Right
+
+# Include organization
+SortIncludes: true
+
+# Language
+Language: Cpp
+Standard: c++17

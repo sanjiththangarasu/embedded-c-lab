@@ -1,5 +1,16 @@
+
 {
     "cmake.buildDirectory": "${workspaceFolder}/cmake-build-vscode",
     "cmake.generator": "Ninja",
-    "cmake.configureOnOpen": true
+    "cmake.configureOnOpen": true,
+
+    "[c]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true
+    },
+
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true
+    }
 }
