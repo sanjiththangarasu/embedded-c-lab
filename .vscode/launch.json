@@ -2,10 +2,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Debug Embedded C Project (GDB)",
+            "name": "Debug Embedded C Project (CMake + GDB)",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/hello_embedded",
+            "program": "${workspaceFolder}/cmake-build-vscode/hello_embedded",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
@@ -13,7 +13,6 @@
             "externalConsole": false,
             "MIMode": "gdb",
             "miDebuggerPath": "/usr/bin/gdb",
-            "preLaunchTask": "Build Embedded C Project",
             "setupCommands": [
                 {
                     "description": "Enable GDB pretty printing",

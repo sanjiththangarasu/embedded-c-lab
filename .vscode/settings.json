@@ -1,0 +1,5 @@
+{
+    "cmake.buildDirectory": "${workspaceFolder}/cmake-build-vscode",
+    "cmake.generator": "Ninja",
+    "cmake.configureOnOpen": true
+}
